@@ -1,10 +1,9 @@
 # Logos
 
-Place the official Duckinux logo files here:
+We want simple pixel-style ducks.
 
-- `duckinux-logo.svg` (primary)
-- `duckinux-logo-dark.svg`
-- `duckinux-icon.svg` (app / favicon style)
-- PNG exports at various sizes
-
-A simple placeholder SVG will be added soon.
+Preferred style:
+- Chunky pixels
+- A bit imperfect
+- Looks handmade / MS Paint-ish
+- Yellow duck + navy background

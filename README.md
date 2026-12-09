@@ -1,111 +1,67 @@
 # Duckinux
 
-**Duckinux** — A duck-themed Linux distribution.  
-*Quack the system.*
-
-![Duckinux Logo Placeholder](assets/logo/duckinux-logo.svg)
-
-## Vision
-
-Duckinux is a fun, polished, and usable Linux desktop experience centered around a friendly duck theme.  
-It aims to be approachable for everyday use while embracing playful branding, custom theming, and a cohesive visual identity.
-
-### Design Goals
-
-- **Cute but usable** — Rubber duck / mallard aesthetic that still feels like a serious desktop
-- **Complete theming** — GRUB, Plymouth, login screen, GTK, icons, wallpapers, sounds
-- **Easy to try** — Live ISO + simple installer (Calamares)
-- **Reproducible** — Build scripts and clear documentation so anyone can rebuild
-
-## Project Status
-
-**Phase 0 – Foundation** (current)
-
-- [x] Repository & project structure
-- [ ] Visual identity (logo, color palette, mascot)
-- [ ] Desktop theme package (GTK + icons + wallpapers)
-- [ ] Boot theme (GRUB + Plymouth)
-- [ ] Live ISO build system (Cubic / live-build)
-- [ ] First public live ISO release
-
-## Repository Layout
+**A silly duck-themed Linux distro**  
+Drawn with a pixel pencil. Quack.
 
 ```
-Duckinux/
-├── assets/                 # Logos, wallpapers, icons, sounds, mockups
-│   ├── logo/
-│   ├── wallpapers/
-│   ├── icons/
-│   └── sounds/
-├── themes/
-│   ├── gtk/                # GTK theme
-│   ├── icons/              # Icon theme
-│   ├── grub/               # GRUB theme
-│   ├── plymouth/           # Boot splash
-│   └── greeter/            # Login screen theme
-├── packages/               # Packaging (deb, etc.)
-├── build/                  # ISO / live-build / Cubic configs
-├── docs/                   # Design docs, build guides, roadmap
-├── branding/               # os-release, issue, plymouth branding text
-└── scripts/                # Helper scripts
+       __
+     <(o )___
+      (  ._> /
+       `---'
 ```
 
-## Quick Start (for contributors)
+## What is this?
 
-### 1. Desktop Theme (installable on existing Ubuntu/Debian)
+Duckinux is a fun, intentionally goofy Linux distribution themed around rubber ducks and rough pixel art.  
+It is not trying to be fancy. It is trying to be silly and usable.
 
-Coming soon — a simple `.deb` or install script that drops the Duckinux theme on any GNOME/KDE/XFCE system.
+Think:
+- Chunky pixel ducks
+- Simple yellow + navy colors
+- Boot screens that look like they were made in MS Paint
+- Quack sounds
 
-### 2. Building the ISO
+## Status
 
-We will support two paths:
+Very early. Right now this repo contains:
 
-- **Cubic** (recommended for beginners) – Ubuntu-based remix
-- **live-build** (Debian) – more reproducible and scriptable
+- Project structure
+- Basic branding files
+- Placeholder themes
+- Roadmap
 
-Detailed instructions will live in `docs/building.md`.
+## Color Palette (simple)
 
-## Color Palette (draft)
+| Color       | Hex       |
+|-------------|-----------|
+| Duck Yellow | `#F4C430` |
+| Beak Orange | `#FF8C00` |
+| Navy        | `#1A1F2E` |
+| Water Blue  | `#4A90A4` |
+| Cream       | `#FFF8E7` |
 
-| Role          | Hex       | Notes                    |
-|---------------|-----------|--------------------------|
-| Primary       | `#F4C430` | Golden duck yellow       |
-| Accent        | `#FF8C00` | Orange beak / feet       |
-| Water / Blue  | `#4A90A4` | Pond / calm blue         |
-| Dark          | `#1A1F2E` | Dark mode background     |
-| Light         | `#FFF8E7` | Cream / paper            |
-| Success       | `#7CB342` | Pond green               |
+## Structure
 
-## Mascot Ideas
+```
+assets/          logos, wallpapers, sounds
+themes/          gtk, icons, grub, plymouth
+branding/        os-release, issue
+docs/            roadmap and build notes
+packages/        future .deb files
+build/           ISO build configs
+scripts/         helpers
+```
 
-- Friendly rubber duck with a subtle Linux/tux influence
-- Stylized mallard for a slightly more “serious” look
-- Pixel-art version for boot screens and terminal
+## Goals
 
-## Contributing
-
-Contributions are very welcome!
-
-1. Open an issue describing what you’d like to work on
-2. Fork the repo and create a feature branch
-3. Submit a pull request
-
-See `docs/CONTRIBUTING.md` (coming soon).
+1. Make a simple installable theme pack (so people can put ducks on their current Ubuntu/Debian)
+2. Make a bootable live ISO that feels like Duckinux
+3. Keep everything simple and a little dumb on purpose
 
 ## License
 
-This project is licensed under the **GNU General Public License v3.0** (or later).  
-See the [LICENSE](LICENSE) file for details.
-
-Artwork and branding assets may have additional terms (to be clarified).
-
-## Credits & Inspiration
-
-- The broader Linux theming community
-- Existing fun distros and spins
-- Everyone who loves ducks
+GPLv3. See LICENSE.
 
 ---
 
-**Quack.**  
-*Made with ❤️ and too many rubber ducks.*
+Quack.

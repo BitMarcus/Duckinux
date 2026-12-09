@@ -7,6 +7,4 @@ VERSION_ID="0.1"
 HOME_URL="https://github.com/BitMarcus/Duckinux"
 SUPPORT_URL="https://github.com/BitMarcus/Duckinux/issues"
 BUG_REPORT_URL="https://github.com/BitMarcus/Duckinux/issues"
-PRIVACY_POLICY_URL=""
 VERSION_CODENAME=quack
-UBUNTU_CODENAME=noble
