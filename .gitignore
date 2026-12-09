@@ -1,0 +1,28 @@
+# Build artifacts
+*.iso
+*.img
+*.squashfs
+build/output/
+*.log
+
+# Cubic project files (if kept locally)
+*.cubic
+
+# OS generated
+.DS_Store
+Thumbs.db
+*~
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temporary
+tmp/
+temp/
