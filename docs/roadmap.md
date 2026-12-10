@@ -1,22 +1,21 @@
 # Roadmap
 
 ## Done
-- [x] Repo + structure
-- [x] Lock chunky 16-bit pixel style
-- [x] Basic branding
-- [x] Easter egg foundations (`ducksay`, quack ideas)
+- [x] Project + pixel style locked
+- [x] Branding files
+- [x] Easter eggs (`ducksay`)
+- [x] Full instructions to build a real bootable ISO with Cubic
 
 ## Now
-- [ ] Real GTK color theme
-- [ ] Simple pixel icon set
-- [ ] GRUB theme
-- [ ] More wallpapers in pure pixel style
-- [ ] Install script for the theme pack
+- [ ] Test first Duckinux ISO
+- [ ] Add basic dark theme colors
+- [ ] Simple GRUB theme
+- [ ] More pixel wallpapers
 
 ## Next
 - [ ] Plymouth pixel duck splash
-- [ ] Full easter egg package
-- [ ] Cubic live ISO
-- [ ] First public release (0.1 Quack)
+- [ ] Proper theme package (.deb)
+- [ ] First public ISO release on GitHub Releases
+- [ ] live-build configuration for fully reproducible builds
 
-Rule: if anything looks too clean, make the pixels bigger and the ducks goofier.
+Goal: A real OS people can download and boot.
