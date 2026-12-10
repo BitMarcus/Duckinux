@@ -1,9 +1,10 @@
 # Logos
 
-We want simple pixel-style ducks.
+All logos and ducks must follow the rough pencil style:
 
-Preferred style:
-- Chunky pixels
-- A bit imperfect
-- Looks handmade / MS Paint-ish
-- Yellow duck + navy background
+- Wobbly lines
+- Looks hand-drawn on paper
+- Imperfect and a bit dumb
+- Not clean digital art
+
+Preferred: pencil sketch + light colored pencil fills.

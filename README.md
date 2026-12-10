@@ -1,36 +1,36 @@
 # Duckinux
 
 **A silly duck-themed Linux distro**  
-Drawn with a pixel pencil. Quack.
+Drawn with a real pencil in a notebook. Quack.
 
 ```
        __
      <(o )___
-      (  ._> /
+      ( ._> /
        `---'
 ```
 
 ## What is this?
 
-Duckinux is a fun, intentionally goofy Linux distribution themed around rubber ducks and rough pixel art.  
-It is not trying to be fancy. It is trying to be silly and usable.
+Duckinux is an intentionally goofy Linux distribution themed around rubber ducks.  
+Everything should look like it was drawn by a kid with a pencil — wobbly lines, uneven eyes, scribbles, imperfect proportions.
 
-Think:
-- Chunky pixel ducks
-- Simple yellow + navy colors
-- Boot screens that look like they were made in MS Paint
-- Quack sounds
+Not clean. Not polished. Not AI-smooth. Just silly.
+
+## Style Rules (important)
+
+- Rough pencil / colored pencil look
+- Wobbly, imperfect lines
+- Ducks with eyes looking different directions
+- Messy scribbles allowed
+- Looks like a notebook doodle
+- Prefer hand-drawn feeling over digital perfection
 
 ## Status
 
-Very early. Right now this repo contains:
+Early. Repo has structure + branding. Visual assets are being made in the pencil style.
 
-- Project structure
-- Basic branding files
-- Placeholder themes
-- Roadmap
-
-## Color Palette (simple)
+## Colors (keep simple)
 
 | Color       | Hex       |
 |-------------|-----------|
@@ -38,7 +38,7 @@ Very early. Right now this repo contains:
 | Beak Orange | `#FF8C00` |
 | Navy        | `#1A1F2E` |
 | Water Blue  | `#4A90A4` |
-| Cream       | `#FFF8E7` |
+| Paper       | `#FFF8E7` |
 
 ## Structure
 
@@ -46,21 +46,21 @@ Very early. Right now this repo contains:
 assets/          logos, wallpapers, sounds
 themes/          gtk, icons, grub, plymouth
 branding/        os-release, issue
-docs/            roadmap and build notes
-packages/        future .deb files
-build/           ISO build configs
+docs/            roadmap + style guide
+packages/        future packages
+build/           ISO stuff
 scripts/         helpers
 ```
 
 ## Goals
 
-1. Make a simple installable theme pack (so people can put ducks on their current Ubuntu/Debian)
-2. Make a bootable live ISO that feels like Duckinux
-3. Keep everything simple and a little dumb on purpose
+1. Silly pencil-style theme pack people can install
+2. Bootable live ISO that feels handmade and dumb
+3. Keep everything simple and a little stupid on purpose
 
 ## License
 
-GPLv3. See LICENSE.
+GPLv3
 
 ---
 

@@ -1,21 +1,20 @@
-# Roadmap (Simple Version)
+# Roadmap
 
 ## Now
-- [x] Repo + basic structure
-- [x] Decide on silly pixel aesthetic
-- [ ] Simple logo (pixel duck)
-- [ ] 2-3 simple wallpapers
-- [ ] Basic GTK theme colors
+- [x] Repo + structure
+- [x] Lock in rough pencil / notebook doodle style
+- [ ] More pencil-style ducks and logos
+- [ ] Simple wallpapers in the same style
+- [ ] Basic dark theme colors
 
 ## Next
-- [ ] Icon theme (just the important ones)
-- [ ] GRUB theme (dark + yellow duck)
-- [ ] Plymouth splash (simple)
-- [ ] Theme install script
+- [ ] Tiny icon set (pencil style)
+- [ ] GRUB theme (dark + scribbly duck)
+- [ ] Simple Plymouth splash
+- [ ] One-click theme install script
 
 ## Later
-- [ ] Live ISO with Cubic
-- [ ] Calamares installer branding
-- [ ] First release
+- [ ] Live ISO (Cubic)
+- [ ] First silly release
 
-Keep it simple. No over-engineering.
+Rule: if it starts looking too clean or professional, make it messier.
