@@ -1,18 +1,17 @@
-# Building a Real Duckinux ISO
+# Building Duckinux 0.1 ISO
 
-This guide turns the Duckinux repo into an actual bootable operating system.
+This is the official way to create a bootable Duckinux 0.1 live ISO.
 
-## Recommended: Cubic (Ubuntu-based)
+## Requirements
 
-Cubic is the easiest way to create a custom Ubuntu ISO.
+- Ubuntu 24.04 or 25.04 host (recommended)
+- ~20 GB free disk space
+- Cubic installed
+- Official Ubuntu Desktop 24.04 ISO
 
-### 1. Prepare your build machine
+## Step-by-step
 
-- Ubuntu 24.04 or 25.04 (host)
-- At least 20 GB free space
-- Good internet connection
-
-Install Cubic:
+### 1. Install Cubic
 
 ```bash
 sudo apt-add-repository ppa:cubic-wizard/release
@@ -20,82 +19,65 @@ sudo apt update
 sudo apt install --no-install-recommends cubic
 ```
 
-### 2. Get the base ISO
+### 2. Download Ubuntu ISO
 
-Download the official Ubuntu Desktop ISO:
-
-- https://ubuntu.com/download/desktop
-
-Prefer the latest LTS (24.04).
+Get the latest Ubuntu 24.04 LTS Desktop ISO from:
+https://ubuntu.com/download/desktop
 
 ### 3. Start Cubic
 
-1. Open Cubic.
-2. Choose a project directory (e.g. `~/duckinux-build`).
-3. Select the Ubuntu ISO you downloaded.
-4. Click Next through the pages until you reach the **chroot terminal**.
+- Open Cubic
+- Choose a project folder (e.g. `~/duckinux-iso`)
+- Select the Ubuntu ISO
+- Click through until you reach the **chroot terminal**
 
-### 4. Apply Duckinux branding inside the chroot
+### 4. Apply Duckinux
 
-In the Cubic chroot terminal, run:
+In the chroot terminal:
 
 ```bash
-# Update and install basics
 apt update
-apt install -y git curl
+apt install -y git
 
-# Clone Duckinux
 git clone https://github.com/BitMarcus/Duckinux.git /tmp/duckinux
 cd /tmp/duckinux
 
-# Apply branding
-cp branding/os-release /etc/os-release
-cp branding/issue /etc/issue
-cp branding/motd /etc/motd
+bash build/cubic/apply-branding.sh
 
-# Install easter eggs
-cp easter-eggs/ducksay /usr/local/bin/ducksay
-chmod +x /usr/local/bin/ducksay
-
-# Optional: set a simple hostname
-echo "duckinux" > /etc/hostname
-
-# Clean up
+# Optional cleanup
 rm -rf /tmp/duckinux
 apt clean
 ```
 
-You can also install extra packages here if you want (pixel fonts, etc.).
+### 5. Generate the ISO
 
-### 5. Finish the ISO in Cubic
+- Continue in Cubic
+- Set the volume name / disk name to **Duckinux 0.1**
+- Generate the ISO
 
-- Continue through Cubic’s pages.
-- Set the disk name / volume ID to something like `Duckinux 0.1`.
-- Generate the ISO.
+### 6. Test
 
-Cubic will create a new `.iso` file in your project folder.
-
-### 6. Test it
-
-Boot the ISO in a virtual machine first:
+Boot the resulting ISO in a virtual machine first:
 
 ```bash
-# Example with QEMU
-qemu-system-x86_64 -m 2048 -cdrom Duckinux-*.iso -boot d
+qemu-system-x86_64 -m 2048 -cdrom Duckinux*.iso -boot d
 ```
 
-Or use VirtualBox / GNOME Boxes / virt-manager.
+Or use VirtualBox / GNOME Boxes.
 
-Once it works, write it to a USB stick with `balenaEtcher`, `dd`, or `Ventoy`.
+When happy, flash it to USB with balenaEtcher, dd, or Ventoy.
 
-## Alternative: Debian live-build
+## After first boot
 
-For a more reproducible and scriptable build, use Debian’s `live-build`.
+```bash
+cat /etc/os-release
+ducksay "It works"
+```
 
-See the files in `build/live-build/` (coming next).
+You should see Duckinux branding and the pixel duck.
 
-## Notes
+## Troubleshooting
 
-- The first versions will still look mostly like Ubuntu underneath, just with Duckinux branding and easter eggs.
-- Full custom GTK theme, GRUB theme, and Plymouth theme will be added in later builds.
-- Keep the pixel ducks goofy.
+- If `ducksay` is missing, the branding script did not run correctly.
+- Always test in a VM before writing to USB.
+- Keep the ISO name short and simple.

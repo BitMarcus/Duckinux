@@ -1,29 +1,27 @@
-# Duckinux Style Guide
+# Duckinux Style Guide (0.1)
 
 ## Official Look
 
 Chunky 16-bit pixel art.  
-Big visible pixels. Imperfect on purpose. Silly.
+Big visible pixels. Goofy. Intentionally imperfect.
 
 ## Duck Rules
 
 - Yellow body (`#F4C430`)
 - Orange beak (`#FF8C00`)
-- Big goofy eyes (can look different directions)
-- Simple shapes, minimal shading
-- Looks handmade / old video game
-- Never clean modern AI art
+- Big eyes that can look different directions
+- Simple shapes, almost no shading
+- Looks like an old pixel game sprite
 
 ## Do
-- Use big pixels
-- Make ducks a little dumb looking
-- Keep colors limited
-- Embrace the 16-bit feel
+- Keep pixels big and chunky
+- Make the ducks a little stupid looking
+- Use the official color palette
 
 ## Don’t
-- Smooth gradients
-- Realistic ducks
+- Smooth modern AI illustrations
 - Clean vector logos
+- Realistic ducks
 - Over-detailing
 
 ## UI Colors
@@ -32,4 +30,3 @@ Big visible pixels. Imperfect on purpose. Silly.
 - Accent: `#F4C430`
 - Highlight: `#FF8C00`
 - Text: `#FFF8E7`
-- Secondary: `#4A90A4`
