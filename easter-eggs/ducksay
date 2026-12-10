@@ -1,0 +1,29 @@
+#!/bin/bash
+# ducksay - a very silly cowsay alternative for Duckinux
+# Usage: ducksay "your message"
+
+MSG="${*:-Quack}"
+
+# Simple word wrap
+wrapped=$(echo "$MSG" | fold -s -w 30)
+
+# Find longest line for the bubble
+max=0
+while IFS= read -r line; do
+  len=${#line}
+  if (( len > max )); then max=$len; fi
+done <<< "$wrapped"
+
+border=$(printf '%*s' "$max" '' | tr ' ' '-')
+
+echo " -$border-"
+while IFS= read -r line; do
+  printf "< %-*s >\n" "$max" "$line"
+done <<< "$wrapped"
+echo " -$border-"
+echo "        \\"
+echo "         \\"
+echo "          __"
+echo "        <(o )___"
+echo "         ( ._> /"
+echo "          \`---'"

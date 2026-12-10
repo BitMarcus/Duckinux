@@ -1,10 +1,10 @@
-# Logos
+# Logos & Pixel Assets
 
-All logos and ducks must follow the rough pencil style:
+All logos and ducks must be chunky 16-bit pixel style.
 
-- Wobbly lines
-- Looks hand-drawn on paper
-- Imperfect and a bit dumb
-- Not clean digital art
+- Big visible pixels
+- Goofy eyes
+- Simple shapes
+- Yellow + orange + navy
 
-Preferred: pencil sketch + light colored pencil fills.
+No smooth AI art. No clean vectors.

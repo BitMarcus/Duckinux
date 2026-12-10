@@ -1,7 +1,12 @@
 # Duckinux GTK Theme
 
-Simple dark theme with yellow/orange accents.
+Dark navy background with yellow and orange accents.
 
-The visual style of icons and any illustrated elements should stay rough and pencil-like.
+Target look:
+- Base: dark (`#1A1F2E`)
+- Accent / highlights: duck yellow (`#F4C430`)
+- Secondary: orange (`#FF8C00`)
+- Text: cream (`#FFF8E7`)
 
-For now this is just a color plan. Actual CSS / theme files come later.
+Will be based on a simple existing theme (Yaru or Adwaita) and recolored.  
+Icons and any graphics stay in chunky pixel style.
